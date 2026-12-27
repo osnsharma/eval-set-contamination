@@ -1,0 +1,67 @@
+[
+  {
+    "id": "q01",
+    "label": "leaked",
+    "text": "Returns are free within thirty days of delivery. Start the return from the order page and a prepaid label arrives by email within a few minutes."
+  },
+  {
+    "id": "q02",
+    "label": "leaked",
+    "text": "The warranty covers manufacturing faults for two years from the date of purchase. Accidental damage, water damage and normal wear are not covered."
+  },
+  {
+    "id": "q03",
+    "label": "leaked",
+    "text": "An invoice copy can be downloaded from the order history page at any time. If the order is older than two years it moves to the archive."
+  },
+  {
+    "id": "q04",
+    "label": "leaked",
+    "text": "Standard shipping takes three working days and costs nothing over fifty. Express delivery arrives the next working day for a flat fee of nine."
+  },
+  {
+    "id": "q05",
+    "label": "leaked",
+    "text": "You can pause a subscription for up to three months from the subscription page. Billing resumes automatically on the end date and pausing does not reset the price."
+  },
+  {
+    "id": "q06",
+    "label": "clean",
+    "text": "According to the policy document, how long does a refund take to reach a bank account after the courier collects the parcel?"
+  },
+  {
+    "id": "q07",
+    "label": "clean",
+    "text": "According to the policy document, can I use two gift cards on the same order at checkout?"
+  },
+  {
+    "id": "q08",
+    "label": "clean",
+    "text": "What happens to the price of my subscription if I pause it twice in one year?"
+  },
+  {
+    "id": "q09",
+    "label": "clean",
+    "text": "Is there a way to get a replacement shipped before I send the faulty unit back?"
+  },
+  {
+    "id": "q10",
+    "label": "clean",
+    "text": "Do late evening orders get picked the same day or the next morning?"
+  },
+  {
+    "id": "q11",
+    "label": "leaked",
+    "text": "Returns are free within forty days of delivery. Start the return from the order page and a prepaid label arrives by email within a few minutes."
+  },
+  {
+    "id": "q12",
+    "label": "leaked",
+    "text": "How long after the courier picks up my parcel does the money come back to my card?"
+  },
+  {
+    "id": "q13",
+    "label": "clean",
+    "text": "Orders placed after four in the afternoon are picked the following morning, so add a day if you order late. Does the same rule apply on a public holiday, and is there a cut off for express orders?"
+  }
+]
